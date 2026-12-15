@@ -1,0 +1,1 @@
+-keep class com.cadflow.nativecad.domain.engine.NativeCadBridge { *; }
